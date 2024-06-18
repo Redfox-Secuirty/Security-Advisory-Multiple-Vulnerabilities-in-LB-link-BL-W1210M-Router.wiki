@@ -13,3 +13,6 @@ LB-LINK routers’ storage of USER1 and USER2 credentials in plaintext poses a s
 
 ![image](https://github.com/Redfox-Secuirty/Security-Advisory-Multiple-Vulnerabilities-in-LB-link-BL-W1210M-Router/assets/173128884/29afcafb-65db-42f1-bd69-89b9615aaa52)
 `Figure: Credentials stored in Cleartext`
+
+![image](https://github.com/Redfox-Secuirty/Security-Advisory-Multiple-Vulnerabilities-in-LB-link-BL-W1210M-Router/assets/173128884/a7ea089c-dd00-4b30-991f-73ca39041b62)
+`Figure: Unencrypted Credentials`
